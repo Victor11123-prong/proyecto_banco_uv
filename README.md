@@ -6,7 +6,7 @@ Es un banco educativo de consola con SQLite y una lista doblemente enlazada de
 clientes. Tiene búsqueda lineal y binaria, un Merge Sort propio que exporta a
 CSV y una comparación de los pasos medidos con la teoría.
 
-**Integrantes:** _(escribir nombres y códigos)_
+**Integrante:** Victor Manuel Gonzalez Tasama
 
 ## Requisitos
 
