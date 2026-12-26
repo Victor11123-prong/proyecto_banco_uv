@@ -1,0 +1,1003 @@
+No hay base de datos, se va a crear una.
+Se cargaron 60 clientes en la lista doble.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 1
+   1. 10340220  Bermúdez Núñez, Diana  (Yumbo)
+   2. 11542004  Jiménez Perea, Sofía  (Jamundí)
+   3. 13320452  Escobar Vargas, Paola  (Cali)
+   4. 20243483  Álvarez Bermúdez, Julián  (Cali)
+   5. 20834547  Rojas Quintero, Andrés  (Jamundí)
+   6. 22034628  Zapata Bermúdez, Luis  (Tuluá)
+   7. 22171427  Franco Perea, Camila  (Palmira)
+   8. 23160265  Torres Bermúdez, Carlos  (Tuluá)
+   9. 23775684  García López, Julián  (Buga)
+  10. 24862807  García Perea, Daniela  (Jamundí)
+  11. 25629378  Muñoz Torres, Sofía  (Buga)
+  12. 25988000  Rojas Ortiz, Luis  (Jamundí)
+  13. 28909714  Álvarez Perea, Santiago  (Jamundí)
+  14. 38215876  Suárez Suárez, Andrés  (Buga)
+  15. 39968745  Quintero Suárez, Luis  (Tuluá)
+  16. 42203407  Suárez García, Laura  (Tuluá)
+  17. 43757517  Álvarez Núñez, Jorge  (Palmira)
+  18. 48552728  Castro Torres, Felipe  (Tuluá)
+  19. 48601278  Torres Muñoz, Ana  (Palmira)
+  20. 49207934  López Díaz, Paola  (Buga)
+  21. 51473104  Álvarez Álvarez, Felipe  (Buga)
+  22. 52175656  López Quintero, Julián  (Palmira)
+  23. 52880483  Suárez Suárez, Óscar  (Cali)
+  24. 55686986  Díaz Torres, Andrés  (Jamundí)
+  25. 56661846  Díaz Zapata, Camila  (Yumbo)
+  26. 57866880  López Vargas, Marcela  (Buga)
+  27. 58793812  Rojas Bermúdez, Felipe  (Palmira)
+  28. 59505484  Muñoz Suárez, Valentina  (Yumbo)
+  29. 60512102  Perea Franco, Andrés  (Cali)
+  30. 63313617  Castro Quintero, Ana  (Yumbo)
+  31. 63522449  Perea Bermúdez, Daniela  (Yumbo)
+  32. 66453983  García Perea, Andrés  (Palmira)
+  33. 66669073  Quintero Quintero, Miguel  (Jamundí)
+  34. 67102035  Franco López, Camila  (Buga)
+  35. 69202768  Franco Escobar, Julián  (Jamundí)
+  36. 70351650  Suárez García, Laura  (Jamundí)
+  37. 71397604  Díaz Díaz, Luis  (Cali)
+  38. 71884106  Hurtado Torres, Miguel  (Buga)
+  39. 75805171  Franco Núñez, Santiago  (Palmira)
+  40. 75888073  Muñoz Vargas, Ana  (Jamundí)
+  41. 76901508  Suárez Franco, Iván  (Jamundí)
+  42. 77446522  Díaz Zapata, Daniela  (Tuluá)
+  43. 77962320  García Álvarez, Sofía  (Jamundí)
+  44. 78695681  Díaz Quintero, Felipe  (Yumbo)
+  45. 78932553  Suárez Muñoz, Andrés  (Buga)
+  46. 82217824  Núñez Bermúdez, Santiago  (Yumbo)
+  47. 83526008  Zapata Bermúdez, Andrés  (Jamundí)
+  48. 84416889  Vargas López, Camila  (Jamundí)
+  49. 84700087  Perea Rojas, Jorge  (Cali)
+  50. 84819744  Perea Díaz, Natalia  (Yumbo)
+  51. 86848884  Quintero Vargas, Ana  (Jamundí)
+  52. 87500451  Álvarez Torres, Iván  (Yumbo)
+  53. 88613714  Torres Jiménez, Miguel  (Palmira)
+  54. 88721495  Rojas Vargas, Felipe  (Palmira)
+  55. 90668968  Quintero Suárez, Óscar  (Tuluá)
+  56. 92437103  Rojas Muñoz, Daniela  (Yumbo)
+  57. 93414184  Quintero Díaz, Paola  (Tuluá)
+  58. 95592988  Jiménez Jiménez, Jorge  (Cali)
+  59. 96542925  Ortiz Hurtado, Sofía  (Tuluá)
+  60. 96865468  Ortiz López, Iván  (Jamundí)
+Total: 60
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 2
+   1. 96865468  Ortiz López, Iván  (Jamundí)
+   2. 96542925  Ortiz Hurtado, Sofía  (Tuluá)
+   3. 95592988  Jiménez Jiménez, Jorge  (Cali)
+   4. 93414184  Quintero Díaz, Paola  (Tuluá)
+   5. 92437103  Rojas Muñoz, Daniela  (Yumbo)
+   6. 90668968  Quintero Suárez, Óscar  (Tuluá)
+   7. 88721495  Rojas Vargas, Felipe  (Palmira)
+   8. 88613714  Torres Jiménez, Miguel  (Palmira)
+   9. 87500451  Álvarez Torres, Iván  (Yumbo)
+  10. 86848884  Quintero Vargas, Ana  (Jamundí)
+  11. 84819744  Perea Díaz, Natalia  (Yumbo)
+  12. 84700087  Perea Rojas, Jorge  (Cali)
+  13. 84416889  Vargas López, Camila  (Jamundí)
+  14. 83526008  Zapata Bermúdez, Andrés  (Jamundí)
+  15. 82217824  Núñez Bermúdez, Santiago  (Yumbo)
+  16. 78932553  Suárez Muñoz, Andrés  (Buga)
+  17. 78695681  Díaz Quintero, Felipe  (Yumbo)
+  18. 77962320  García Álvarez, Sofía  (Jamundí)
+  19. 77446522  Díaz Zapata, Daniela  (Tuluá)
+  20. 76901508  Suárez Franco, Iván  (Jamundí)
+  21. 75888073  Muñoz Vargas, Ana  (Jamundí)
+  22. 75805171  Franco Núñez, Santiago  (Palmira)
+  23. 71884106  Hurtado Torres, Miguel  (Buga)
+  24. 71397604  Díaz Díaz, Luis  (Cali)
+  25. 70351650  Suárez García, Laura  (Jamundí)
+  26. 69202768  Franco Escobar, Julián  (Jamundí)
+  27. 67102035  Franco López, Camila  (Buga)
+  28. 66669073  Quintero Quintero, Miguel  (Jamundí)
+  29. 66453983  García Perea, Andrés  (Palmira)
+  30. 63522449  Perea Bermúdez, Daniela  (Yumbo)
+  31. 63313617  Castro Quintero, Ana  (Yumbo)
+  32. 60512102  Perea Franco, Andrés  (Cali)
+  33. 59505484  Muñoz Suárez, Valentina  (Yumbo)
+  34. 58793812  Rojas Bermúdez, Felipe  (Palmira)
+  35. 57866880  López Vargas, Marcela  (Buga)
+  36. 56661846  Díaz Zapata, Camila  (Yumbo)
+  37. 55686986  Díaz Torres, Andrés  (Jamundí)
+  38. 52880483  Suárez Suárez, Óscar  (Cali)
+  39. 52175656  López Quintero, Julián  (Palmira)
+  40. 51473104  Álvarez Álvarez, Felipe  (Buga)
+  41. 49207934  López Díaz, Paola  (Buga)
+  42. 48601278  Torres Muñoz, Ana  (Palmira)
+  43. 48552728  Castro Torres, Felipe  (Tuluá)
+  44. 43757517  Álvarez Núñez, Jorge  (Palmira)
+  45. 42203407  Suárez García, Laura  (Tuluá)
+  46. 39968745  Quintero Suárez, Luis  (Tuluá)
+  47. 38215876  Suárez Suárez, Andrés  (Buga)
+  48. 28909714  Álvarez Perea, Santiago  (Jamundí)
+  49. 25988000  Rojas Ortiz, Luis  (Jamundí)
+  50. 25629378  Muñoz Torres, Sofía  (Buga)
+  51. 24862807  García Perea, Daniela  (Jamundí)
+  52. 23775684  García López, Julián  (Buga)
+  53. 23160265  Torres Bermúdez, Carlos  (Tuluá)
+  54. 22171427  Franco Perea, Camila  (Palmira)
+  55. 22034628  Zapata Bermúdez, Luis  (Tuluá)
+  56. 20834547  Rojas Quintero, Andrés  (Jamundí)
+  57. 20243483  Álvarez Bermúdez, Julián  (Cali)
+  58. 13320452  Escobar Vargas, Paola  (Cali)
+  59. 11542004  Jiménez Perea, Sofía  (Jamundí)
+  60. 10340220  Bermúdez Núñez, Diana  (Yumbo)
+Total: 60
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 3
+Documento del cliente: abc
+  Escriba un numero entero desde 0, sin puntos y de maximo 12 digitos.
+Documento del cliente: 25988000
+  Documento: 25988000
+  Nombre:    Luis Rojas Ortiz
+  Ciudad:    Jamundí
+  Telefono:  3005339316
+  Cuenta 50001 CORRIENTE $4,630,000
+  Saldo total: $4,630,000
+  Nodo anterior:  25629378
+  Nodo siguiente: 28909714
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 3
+Documento del cliente: 99999999999999999999
+  Escriba un numero entero desde 0, sin puntos y de maximo 12 digitos.
+Documento del cliente: 999
+No existe un cliente con ese documento.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 4
+Documento: 25988000
+Ya existe un cliente con ese documento.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 4
+Documento: 1107000111
+Nombre: Lucía
+Apellidos: Ñáñez Mina
+Ciudad: Cali
+Telefono: 3001234567
+Tipo de cuenta (1 = AHORROS, 2 = CORRIENTE): 1
+Saldo inicial: 150000
+Cliente agregado con la cuenta 50077.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 10
+Documento a buscar: 1107000111
+  Documento: 1107000111
+  Nombre:    Lucía Ñáñez Mina
+  Ciudad:    Cali
+  Telefono:  3001234567
+  Cuenta 50077 AHORROS   $150,000
+  Saldo total: $150,000
+Pasos: 61  (peor caso con n = 61: 61)
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 11
+Documento a buscar: 1107000111
+Posicion en el arreglo ordenado: 60
+  Documento: 1107000111
+  Nombre:    Lucía Ñáñez Mina
+  Ciudad:    Cali
+  Telefono:  3001234567
+  Cuenta 50077 AHORROS   $150,000
+  Saldo total: $150,000
+Pasos: 6  (peor caso con n = 61: 6)
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 10
+Documento a buscar: 999
+No se encontro.
+Pasos: 61  (peor caso con n = 61: 61)
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 11
+Documento a buscar: 999
+No se encontro.
+Pasos: 5  (peor caso con n = 61: 6)
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 5
+Documento del cliente: 1107000111
+  Documento: 1107000111
+  Nombre:    Lucía Ñáñez Mina
+  Ciudad:    Cali
+  Telefono:  3001234567
+  Cuenta 50077 AHORROS   $150,000
+  Saldo total: $150,000
+Seguro que desea eliminar este cliente y sus cuentas? (s/n): x
+  Responda s o n.
+Seguro que desea eliminar este cliente y sus cuentas? (s/n): n
+No se elimino nada.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 5
+Documento del cliente: 1107000111
+  Documento: 1107000111
+  Nombre:    Lucía Ñáñez Mina
+  Ciudad:    Cali
+  Telefono:  3001234567
+  Cuenta 50077 AHORROS   $150,000
+  Saldo total: $150,000
+Seguro que desea eliminar este cliente y sus cuentas? (s/n): s
+Cliente eliminado.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 3
+Documento del cliente: 1107000111
+No existe un cliente con ese documento.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 6
+Documento del cliente: 25988000
+Tipo de cuenta (1 = AHORROS, 2 = CORRIENTE): 1
+Saldo inicial: 20000
+Cuenta 50077 creada.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 8
+Numero de cuenta: 50001
+  Saldo actual: $4,630,000
+1 = depositar, 2 = retirar: 1
+Valor: 50000
+Listo. Saldo nuevo: $4,680,000
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 8
+Numero de cuenta: 50001
+  Saldo actual: $4,680,000
+1 = depositar, 2 = retirar: 2
+Valor: 999999999
+Saldo insuficiente, no se hizo el retiro.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 8
+Numero de cuenta: 50001
+  Saldo actual: $4,680,000
+1 = depositar, 2 = retirar: 2
+Valor: 30000
+Listo. Saldo nuevo: $4,650,000
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 9
+Numero de cuenta: 50001
+  2026-12-26 14:15:36  DEPOSITO $50,000
+  2026-12-26 14:15:37  RETIRO   $30,000
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 7
+Numero de cuenta: 50001
+  Cuenta 50001 CORRIENTE $4,650,000
+Seguro que desea eliminar esta cuenta? (s/n): n
+No se elimino nada.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 7
+Numero de cuenta: 50001
+  Cuenta 50001 CORRIENTE $4,650,000
+Seguro que desea eliminar esta cuenta? (s/n): s
+Cuenta eliminada.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 12
+   1. 51473104  Álvarez Álvarez, Felipe  (Buga)
+   2. 20243483  Álvarez Bermúdez, Julián  (Cali)
+   3. 43757517  Álvarez Núñez, Jorge  (Palmira)
+   4. 28909714  Álvarez Perea, Santiago  (Jamundí)
+   5. 87500451  Álvarez Torres, Iván  (Yumbo)
+   6. 10340220  Bermúdez Núñez, Diana  (Yumbo)
+   7. 63313617  Castro Quintero, Ana  (Yumbo)
+   8. 48552728  Castro Torres, Felipe  (Tuluá)
+   9. 71397604  Díaz Díaz, Luis  (Cali)
+  10. 78695681  Díaz Quintero, Felipe  (Yumbo)
+  11. 55686986  Díaz Torres, Andrés  (Jamundí)
+  12. 56661846  Díaz Zapata, Camila  (Yumbo)
+  13. 77446522  Díaz Zapata, Daniela  (Tuluá)
+  14. 13320452  Escobar Vargas, Paola  (Cali)
+  15. 69202768  Franco Escobar, Julián  (Jamundí)
+  16. 67102035  Franco López, Camila  (Buga)
+  17. 75805171  Franco Núñez, Santiago  (Palmira)
+  18. 22171427  Franco Perea, Camila  (Palmira)
+  19. 77962320  García Álvarez, Sofía  (Jamundí)
+  20. 23775684  García López, Julián  (Buga)
+  21. 66453983  García Perea, Andrés  (Palmira)
+  22. 24862807  García Perea, Daniela  (Jamundí)
+  23. 71884106  Hurtado Torres, Miguel  (Buga)
+  24. 95592988  Jiménez Jiménez, Jorge  (Cali)
+  25. 11542004  Jiménez Perea, Sofía  (Jamundí)
+  26. 49207934  López Díaz, Paola  (Buga)
+  27. 52175656  López Quintero, Julián  (Palmira)
+  28. 57866880  López Vargas, Marcela  (Buga)
+  29. 59505484  Muñoz Suárez, Valentina  (Yumbo)
+  30. 25629378  Muñoz Torres, Sofía  (Buga)
+  31. 75888073  Muñoz Vargas, Ana  (Jamundí)
+  32. 82217824  Núñez Bermúdez, Santiago  (Yumbo)
+  33. 96542925  Ortiz Hurtado, Sofía  (Tuluá)
+  34. 96865468  Ortiz López, Iván  (Jamundí)
+  35. 63522449  Perea Bermúdez, Daniela  (Yumbo)
+  36. 84819744  Perea Díaz, Natalia  (Yumbo)
+  37. 60512102  Perea Franco, Andrés  (Cali)
+  38. 84700087  Perea Rojas, Jorge  (Cali)
+  39. 93414184  Quintero Díaz, Paola  (Tuluá)
+  40. 66669073  Quintero Quintero, Miguel  (Jamundí)
+  41. 39968745  Quintero Suárez, Luis  (Tuluá)
+  42. 90668968  Quintero Suárez, Óscar  (Tuluá)
+  43. 86848884  Quintero Vargas, Ana  (Jamundí)
+  44. 58793812  Rojas Bermúdez, Felipe  (Palmira)
+  45. 92437103  Rojas Muñoz, Daniela  (Yumbo)
+  46. 25988000  Rojas Ortiz, Luis  (Jamundí)
+  47. 20834547  Rojas Quintero, Andrés  (Jamundí)
+  48. 88721495  Rojas Vargas, Felipe  (Palmira)
+  49. 76901508  Suárez Franco, Iván  (Jamundí)
+  50. 42203407  Suárez García, Laura  (Tuluá)
+  51. 70351650  Suárez García, Laura  (Jamundí)
+  52. 78932553  Suárez Muñoz, Andrés  (Buga)
+  53. 38215876  Suárez Suárez, Andrés  (Buga)
+  54. 52880483  Suárez Suárez, Óscar  (Cali)
+  55. 23160265  Torres Bermúdez, Carlos  (Tuluá)
+  56. 88613714  Torres Jiménez, Miguel  (Palmira)
+  57. 48601278  Torres Muñoz, Ana  (Palmira)
+  58. 84416889  Vargas López, Camila  (Jamundí)
+  59. 83526008  Zapata Bermúdez, Andrés  (Jamundí)
+  60. 22034628  Zapata Bermúdez, Luis  (Tuluá)
+Total: 60
+Comparaciones: 285
+Archivo creado: salida/clientes_ordenados.csv
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 13
+  50077  AHORROS   $      20,000
+  50064  AHORROS   $     103,000
+  50030  CORRIENTE $     177,000
+  50025  AHORROS   $     219,000
+  50010  AHORROS   $     285,000
+  50062  AHORROS   $     321,000
+  50002  AHORROS   $     410,000
+  50021  CORRIENTE $     701,000
+  50014  AHORROS   $     765,000
+  50054  AHORROS   $     932,000
+  50075  CORRIENTE $   1,107,000
+  50019  AHORROS   $   1,114,000
+  50073  AHORROS   $   1,172,000
+  50060  CORRIENTE $   1,219,000
+  50008  AHORROS   $   1,237,000
+  50018  CORRIENTE $   1,277,000
+  50055  CORRIENTE $   1,338,000
+  50029  AHORROS   $   1,430,000
+  50059  AHORROS   $   1,512,000
+  50043  CORRIENTE $   1,529,000
+  50031  AHORROS   $   1,533,000
+  50015  AHORROS   $   1,638,000
+  50041  CORRIENTE $   1,766,000
+  50048  AHORROS   $   1,776,000
+  50036  AHORROS   $   1,905,000
+  50016  CORRIENTE $   2,040,000
+  50005  CORRIENTE $   2,066,000
+  50050  AHORROS   $   2,070,000
+  50045  CORRIENTE $   2,115,000
+  50009  AHORROS   $   2,140,000
+  50042  AHORROS   $   2,170,000
+  50061  CORRIENTE $   2,171,000
+  50052  AHORROS   $   2,315,000
+  50011  CORRIENTE $   2,386,000
+  50070  AHORROS   $   2,459,000
+  50046  AHORROS   $   2,548,000
+  50068  CORRIENTE $   2,567,000
+  50044  CORRIENTE $   2,587,000
+  50026  CORRIENTE $   2,680,000
+  50056  AHORROS   $   2,910,000
+  50069  AHORROS   $   2,913,000
+  50076  CORRIENTE $   2,923,000
+  50017  AHORROS   $   2,936,000
+  50013  CORRIENTE $   3,042,000
+  50066  AHORROS   $   3,079,000
+  50072  CORRIENTE $   3,127,000
+  50032  AHORROS   $   3,149,000
+  50051  CORRIENTE $   3,197,000
+  50024  AHORROS   $   3,199,000
+  50023  CORRIENTE $   3,208,000
+  50065  AHORROS   $   3,279,000
+  50007  CORRIENTE $   3,302,000
+  50022  AHORROS   $   3,385,000
+  50058  CORRIENTE $   3,412,000
+  50035  CORRIENTE $   3,652,000
+  50012  CORRIENTE $   3,720,000
+  50047  CORRIENTE $   3,745,000
+  50006  AHORROS   $   3,933,000
+  50034  AHORROS   $   3,958,000
+  50003  AHORROS   $   3,959,000
+  50033  CORRIENTE $   4,086,000
+  50063  CORRIENTE $   4,221,000
+  50071  AHORROS   $   4,379,000
+  50039  CORRIENTE $   4,420,000
+  50037  CORRIENTE $   4,475,000
+  50004  AHORROS   $   4,479,000
+  50020  CORRIENTE $   4,481,000
+  50040  AHORROS   $   4,663,000
+  50038  AHORROS   $   4,698,000
+  50067  AHORROS   $   4,766,000
+  50053  CORRIENTE $   4,807,000
+  50027  AHORROS   $   4,853,000
+  50074  AHORROS   $   4,865,000
+  50049  CORRIENTE $   4,876,000
+  50057  CORRIENTE $   4,900,000
+  50028  CORRIENTE $   4,910,000
+Comparaciones: 380
+Archivo creado: salida/cuentas_por_saldo.csv
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 14
+Midiendo, puede tardar unos segundos...
+       |   BUSQUEDA LINEAL   |     BUSQUEDA BINARIA      |      MERGE SORT
+     n | promedio  peor caso | log2(n) promedio peor caso| n*log2(n) comparac.
+------------------------------------------------------------------------------
+    50 |     27.5         50 |    5.64      4.9         6 |       282       228
+   100 |     48.6        100 |    6.64      5.9         7 |       664       535
+   500 |    261.2        500 |    8.97      7.9         9 |      4483      3876
+  1000 |    474.5       1000 |    9.97      9.0        10 |      9966      8712
+  5000 |   2414.1       5000 |   12.29     11.6        13 |     61439     55205
+ 10000 |   4888.1      10000 |   13.29     12.2        14 |    132877    120441
+Archivo creado: salida/comparacion_pasos.csv
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 15
+Se borran los cambios hechos. Continuar? (s/n): n
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 99
+Opcion no valida.
+
+=============== BANCO UV ===============
+ Clientes (lista doble)
+  1. Mostrar clientes hacia adelante
+  2. Mostrar clientes hacia atras
+  3. Consultar un cliente y sus saldos
+  4. Agregar cliente
+  5. Eliminar cliente
+ Cuentas
+  6. Agregar cuenta
+  7. Eliminar cuenta
+  8. Depositar o retirar
+  9. Ver movimientos de una cuenta
+ Algoritmos
+ 10. Busqueda lineal por documento
+ 11. Busqueda binaria por documento
+ 12. Ordenar clientes por apellidos (CSV)
+ 13. Ordenar cuentas por saldo (CSV)
+ 14. Comparar pasos con la teoria
+ Base de datos
+ 15. Volver a generar los datos iniciales
+  0. Salir
+========================================
+Opcion: 0
+Hasta luego.
